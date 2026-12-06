@@ -46,33 +46,6 @@ form {
     padding: 10px;
 }
 
-.part {
-    width: 4px;
-    height: 100vh;
-    background-color: blueviolet;
-}
-
-h2 {
-    margin: 30px 20px;
-
-}
-
-.our {
-    width: 100px;
-    height: 100px;
-    margin: 10px;
-    background-color: rgb(109, 162, 199);
-}
-
-.tere {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    flex-direction: column;
-    margin: 20px 30px;
-
-}
-
 .bottom {
     width: 700px;
     height: 100%;
