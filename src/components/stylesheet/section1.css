@@ -1,0 +1,123 @@
+.hero {
+    width: 100%;
+    height: 550px;
+    display: flex;
+
+}
+
+.note {
+    height: 590;
+    width: 100%;
+    display: flex;
+}
+
+form {
+    height: 550px;
+    width: 600px;
+    padding: 25px;
+    gap: 20px;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+
+}
+
+.note input {
+    border-radius: 10px;
+    font-size: medium;
+    border: 2px solid blueviolet;
+    padding: 10px 25px;
+    height: 60px;
+}
+
+.note textarea {
+    font-size: medium;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 25px;
+    height: 140px;
+
+}
+
+.note button {
+    font-size: medium;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.part {
+    width: 4px;
+    height: 100vh;
+    background-color: blueviolet;
+}
+
+h2 {
+    margin: 30px 20px;
+
+}
+
+.our {
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    background-color: rgb(109, 162, 199);
+}
+
+.tere {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: column;
+    margin: 20px 30px;
+
+}
+
+.bottom {
+    width: 700px;
+    height: 100%;
+    margin: 5px 30px;
+}
+
+.pencil {
+    height: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    overflow: auto;
+}
+
+.pen {
+    padding: 15px;
+    margin-top: 15px;
+    width: 150px;
+    height: 200px;
+    border-radius: 10px;
+
+
+    background-image: url('https://static.vecteezy.com/system/resources/previews/037/152/677/non_2x/sticky-note-paper-background-free-png.png');
+    background-position: center;
+    background-size: cover;
+    flex-shrink: 0;
+}
+
+.pen h3 {
+    margin-top: 2px;
+    font-size: x-large;
+    font: bolder;
+}
+
+.pen p {
+    margin-top: 7px;
+    font-size: medium;
+    color: grey;
+
+}
+
+#del {
+    padding: 1px 50px;
+    background-color: red;
+}
+
+#reso {
+    gap: 20px;
+}
