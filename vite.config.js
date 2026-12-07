@@ -4,5 +4,6 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-   base: '/Note-make-project/',
+  base: '/Note-make-project/',
+ 
 })
