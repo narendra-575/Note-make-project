@@ -94,3 +94,125 @@ form {
 #reso {
     gap: 20px;
 }
+
+
+/* Mobile screens */
+@media (max-width: 768px) {
+
+    .hero {
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .note {
+        height: auto;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    form {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .note input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .note textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .bottom {
+        width: 100%;
+        height: auto;
+        margin: 20px 0;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+
+    .bottom h1 {
+        font-size: 25px;
+    }
+
+    .pencil {
+        height: auto;
+        max-height: 500px;
+        overflow-y: auto;
+        justify-content: center;
+        gap: 15px;
+        padding: 10px 0;
+    }
+
+    .pen {
+        width: 140px;
+        height: 190px;
+        box-sizing: border-box;
+        margin-top: 0;
+    }
+
+    #del {
+        padding: 2px 30px;
+    }
+
+}
+
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+
+    form {
+        padding: 15px;
+    }
+
+    .note input {
+        height: 50px;
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .note textarea {
+        height: 120px;
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .note button {
+        font-size: 14px;
+    }
+
+    .bottom {
+        padding: 5px 15px;
+    }
+
+    .pencil {
+        justify-content: space-evenly;
+        gap: 10px;
+    }
+
+     .pen {
+        width: 135px;
+        height: 185px;
+        padding: 12px;
+    }
+
+    .pen h3 {
+        font-size: 18px;
+        overflow-wrap: anywhere;
+    }
+
+    .pen p {
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    #del {
+        margin: 3px;
+        padding: 2px 30px;
+    }
+
+}
